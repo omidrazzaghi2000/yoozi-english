@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="یوزی">
+  <defs>
+    <radialGradient id="g" cx="40%" cy="30%" r="75%"><stop offset="0" stop-color="#FFDF99"/><stop offset="1" stop-color="#F5A623"/></radialGradient>
+  </defs>
+  <ellipse cx="160" cy="266" rx="80" ry="52" fill="url(#g)"/>
+  <ellipse cx="160" cy="276" rx="44" ry="36" fill="#FFF3D6"/>
+  <path d="M94 212 Q160 252 226 212 L230 236 Q160 276 90 236 Z" fill="#2563EB"/>
+  <path d="M198 238 l24 46 l-28 -8 z" fill="#1D4ED8"/>
+  <circle cx="84" cy="74" r="34" fill="#F5A623"/><circle cx="84" cy="76" r="17" fill="#7C4A1E"/>
+  <circle cx="236" cy="74" r="34" fill="#F5A623"/><circle cx="236" cy="76" r="17" fill="#7C4A1E"/>
+  <ellipse cx="160" cy="140" rx="104" ry="94" fill="url(#g)"/>
+  <g fill="#7C4A1E">
+    <circle cx="118" cy="66" r="7"/><circle cx="160" cy="56" r="8"/><circle cx="202" cy="66" r="7"/>
+    <circle cx="138" cy="86" r="5"/><circle cx="182" cy="86" r="5"/><circle cx="70" cy="138" r="6"/><circle cx="250" cy="138" r="6"/>
+  </g>
+  <ellipse cx="160" cy="182" rx="52" ry="38" fill="#FFF3D6"/>
+  <ellipse cx="120" cy="132" rx="19" ry="22" fill="#fff"/><ellipse cx="200" cy="132" rx="19" ry="22" fill="#fff"/>
+  <circle cx="123" cy="135" r="12" fill="#1F2937"/><circle cx="197" cy="135" r="12" fill="#1F2937"/>
+  <circle cx="127" cy="130" r="4.5" fill="#fff"/><circle cx="201" cy="130" r="4.5" fill="#fff"/>
+  <g stroke="#3B2410" fill="none" stroke-linecap="round">
+    <path d="M106 154 Q102 178 114 198" stroke-width="7"/>
+    <path d="M214 154 Q218 178 206 198" stroke-width="7"/>
+    <path d="M160 180 v10 M160 190 q-14 14 -26 2 M160 190 q14 14 26 2" stroke-width="5"/>
+  </g>
+  <path d="M146 165 h28 l-14 15 z" fill="#3B2410" stroke="#3B2410" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="90" cy="178" r="12" fill="#FDA4AF" opacity=".7"/><circle cx="230" cy="178" r="12" fill="#FDA4AF" opacity=".7"/>
+</svg>

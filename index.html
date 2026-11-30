@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>یوزی | انگلیسی برای محمدحسین</title>
+  <meta name="description" content="آموزش بازی‌گونه‌ی زبان انگلیسی برای محمدحسین: خواندن، نوشتن، شنیدن و صحبت کردن از پایه، با نمایش روشن پیشرفت برای خانواده.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#2563eb">
+  <link rel="icon" href="img/mascot/fallback.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Baloo+Bhaijaan+2:wght@500;700;800&family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">پرش به محتوای اصلی</a>
+
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#top" aria-label="یوزی، صفحه‌ی اصلی">
+        <img src="img/mascot/fallback.svg" alt="" width="46" height="46">
+        <span>یوزی<small>انگلیسی برای محمدحسین</small></span>
+      </a>
+      <nav class="head-nav" aria-label="بخش‌های صفحه">
+        <a href="#skills">چهار مهارت</a>
+        <a href="#courses">درس‌ها</a>
+        <a href="#progress">نمایش پیشرفت</a>
+        <a href="#family">خانواده</a>
+      </nav>
+      <div class="head-tools">
+        <button class="btn btn-sm" type="button" data-open-login><span data-login-label>ورود</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <span id="top"></span>
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div>
+        <span class="chip c-pink">ویژه‌ی محمدحسین، کلاس چهارم دبستان</span>
+        <h1 id="hero-title">انگلیسی را با <em>یوزی</em><br><span class="hl">مثل بازی</span> یاد بگیر!</h1>
+        <p class="lead">از الفبا شروع می‌کنیم و قدم‌به‌قدم جلو می‌رویم: خواندن، نوشتن، شنیدن و صحبت کردن. هر درس کوتاه است، آزمون دارد و ستاره می‌دهد.</p>
+        <div class="hero-cta">
+          <button class="btn btn-lg btn-pink" type="button" data-open-login><span data-cta-label>ورود و شروع یادگیری</span></button>
+          <a class="btn btn-white" href="#courses">دیدن درس‌ها</a>
+        </div>
+        <p class="muted" style="margin:0">مامان و بابا هم با همان نام کاربری وارد می‌شوند و پیشرفت را می‌بینند.</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="float f1">Hello!</span>
+        <span class="float f3">A B C</span>
+        <span class="float f2">Good job!</span>
+        <span id="hero-mascot"></span>
+      </div>
+    </section>
+
+    <section class="wrap" aria-label="آمار دوره" style="padding-top:0">
+      <div class="facts" id="facts"></div>
+    </section>
+
+    <section class="wrap" id="skills" aria-labelledby="skills-title">
+      <div class="sec-head">
+        <h2 id="skills-title">چهار مهارت، در هر فصل</h2>
+        <p>هر فصل پنج درس دارد: یک درس برای هر مهارت و یک آزمون، شبیه کتاب‌های تست که محمدحسین به آن‌ها عادت دارد.</p>
+      </div>
+      <div class="grid-4" id="skill-cards"></div>
+    </section>
+
+    <section class="wrap" id="courses" aria-labelledby="courses-title">
+      <div class="sec-head">
+        <h2 id="courses-title">نقشه‌ی درس‌ها</h2>
+        <p>ده فصل از پایه‌ی پایه. هر فصل با کلمه‌های تصویری، جمله‌های ساده و تمرین همراه است.</p>
+      </div>
+      <div class="grid-3" id="course-cards"></div>
+    </section>
+
+    <section class="wrap" id="progress" aria-labelledby="progress-title">
+      <div class="demo">
+        <div>
+          <h2 id="progress-title">پیشرفت، جلوی چشم همه</h2>
+          <p class="muted">بعد از ورود، داشبورد نشان می‌دهد محمدحسین کجای راه است. لازم نیست چیزی را حدس بزنید.</p>
+          <ul>
+            <li><span class="blob sm c-blue" id="i1"></span>درصد پیشرفت کل دوره و هر مهارت جداگانه</li>
+            <li><span class="blob sm c-amber" id="i2"></span>روزهای پیاپی تمرین و دقیقه‌های هر روز هفته</li>
+            <li><span class="blob sm c-mint" id="i3"></span>کلمه‌های یادگرفته و کلمه‌هایی که تمرین بیشتر می‌خواهند</li>
+            <li><span class="blob sm c-pink" id="i4"></span>کارنامه‌ی قابل چاپ و پیوند گزارش برای مامان و بابا</li>
+          </ul>
+          <button class="btn btn-amber" type="button" data-open-login>ورود و دیدن پیشرفت واقعی</button>
+        </div>
+        <div class="clay demo-card" id="demo-card" aria-label="نمونه‌ی نمایش پیشرفت">
+          <span class="ribbon">نمونه‌ی نمایشی</span>
+          <div class="big-progress" style="grid-template-columns:auto 1fr;gap:20px">
+            <div class="ring sm" id="demo-ring"></div>
+            <div class="tiles">
+              <div class="tile c-amber"><div><b>۵</b><span>روز پیاپی</span></div></div>
+              <div class="tile c-mint"><div><b>۴۲</b><span>کلمه</span></div></div>
+            </div>
+          </div>
+          <div id="demo-bars" style="display:grid;gap:12px;margin-top:20px"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="how-title">
+      <div class="sec-head">
+        <h2 id="how-title">هر روز فقط سه قدم</h2>
+      </div>
+      <div class="grid-3 steps">
+        <div class="clay tint c-blue step"><h3>وارد شو</h3><p class="muted">با نام کاربری خانوادگی وارد شو. یوزی درس بعدی را خودش نشان می‌دهد.</p></div>
+        <div class="clay tint c-pink step"><h3>یک درس کوتاه</h3><p class="muted">کلمه‌ها را ببین و بشنو، بعد تمرین کن. هر درس حدود ده دقیقه است.</p></div>
+        <div class="clay tint c-mint step"><h3>ستاره بگیر</h3><p class="muted">نمره و ستاره‌ات ثبت می‌شود و در داشبورد و کارنامه دیده می‌شود.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="family" aria-labelledby="family-title">
+      <div class="sec-head">
+        <h2 id="family-title">دیوار تشویق خانواده</h2>
+        <p id="family-sub">مامان، بابا و هر کسی که وارد می‌شود می‌تواند برای محمدحسین پیام تشویقی بنویسد.</p>
+      </div>
+      <div class="grid-3" id="notes"></div>
+    </section>
+
+    <section class="wrap">
+      <div class="cta-band">
+        <span id="cta-mascot"></span>
+        <h2>آماده‌ای، محمدحسین؟</h2>
+        <p>اوّلین درس فقط ده دقیقه وقت می‌گیرد. یوزی منتظر توست!</p>
+        <button class="btn btn-lg btn-amber" type="button" data-open-login><span data-cta-label>ورود و شروع یادگیری</span></button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>یوزی، همراه انگلیسی محمدحسین. ساخته‌شده با عشق برای خانواده.</p>
+  </footer>
+
+  <dialog class="modal" id="login" aria-labelledby="login-title">
+    <form class="clay login-card" id="login-form" novalidate>
+      <button class="close-x" type="button" id="login-close" aria-label="بستن پنجره‌ی ورود"></button>
+      <span id="login-mascot"></span>
+      <h2 id="login-title">ورود به یوزی</h2>
+      <div class="form-error hide" id="login-error" role="alert"></div>
+      <div class="field">
+        <label for="u">نام کاربری</label>
+        <input id="u" name="username" dir="ltr" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+        <span class="hint">با حروف انگلیسی کوچک</span>
+      </div>
+      <div class="field">
+        <label for="p">رمز عبور</label>
+        <div class="pass-row">
+          <input id="p" name="password" type="password" dir="ltr" autocomplete="current-password" required>
+          <button class="toggle" type="button" id="toggle-pass" aria-label="نمایش رمز" aria-pressed="false"></button>
+        </div>
+      </div>
+      <button class="btn btn-lg" type="submit" id="login-submit" style="width:100%">ورود</button>
+    </form>
+  </dialog>
+
+  <script src="js/config.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>
