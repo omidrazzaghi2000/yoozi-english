@@ -273,10 +273,11 @@
     } catch (e) { /* صدا در این مرورگر در دسترس نیست */ }
   };
 
-  /* ---------- تصویر پشتیبان (یوزی) ---------- */
+  /* ---------- تصویر پشتیبان (یوزی) ----------
+     اگر تصویر یک حالت هنوز ساخته نشده باشد، اوّل hello.png و بعد طرح ساده نشان داده می‌شود. */
   YZ.mascot = (pose, cls, alt) =>
     '<img class="mascot ' + (cls || '') + '" src="img/mascot/' + pose + '.png" alt="' + YZ.esc(alt || 'یوزی، پشتیبان مهربان تو') +
-    '" onerror="this.onerror=null;this.src=\'img/mascot/fallback.svg\'" width="320" height="320" decoding="async">';
+    '" onerror="if(!this.dataset.f){this.dataset.f=1;this.src=\'img/mascot/hello.png\'}else{this.onerror=null;this.src=\'img/mascot/fallback.svg\'}" width="320" height="320" decoding="async">';
 
   /* ---------- تاریخ ---------- */
   const fmt = (opts) => { try { return new Intl.DateTimeFormat('fa-IR', opts); } catch (e) { return new Intl.DateTimeFormat('fa', opts); } };
